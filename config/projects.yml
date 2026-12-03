@@ -1,0 +1,20 @@
+- name: Alyx
+  description: Multi-agent orchestration for Open WebUI, powered by LangGraph, LiteLLM and MCP.
+  status: PUBLIC SOURCE
+  url: https://github.com/adenyrr/alyx
+  github: adenyrr/alyx
+- name: Calamares
+  description: An immersive learning platform for open infrastructure, security and certification practice.
+  status: IN DEVELOPMENT
+- name: mkvoid
+  description: A self-hosted infrastructure lab for reproducible operations and security engineering.
+  status: HOMELAB
+  url: https://adenyrr.me/infra
+- name: Certification training
+  description: Practice quizzes and timed mock exams for infrastructure and cloud certifications.
+  status: PUBLISHED
+  url: https://train.adenyrr.me/
+- name: Infrastructure documentation
+  description: Technical guides, architecture and operational knowledge.
+  status: PUBLISHED
+  url: https://docu.adenyrr.me/

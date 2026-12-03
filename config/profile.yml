@@ -1,0 +1,18 @@
+name: .adenyrr
+role: Sovereign Systems Operator
+summary: I design, build and operate secure, open and reproducible infrastructure. From bare metal to application delivery, with privacy and digital sovereignty in mind.
+website: https://adenyrr.me/
+links:
+  Website: https://adenyrr.me/
+  Infrastructure: https://adenyrr.me/infra
+  Documentation: https://docu.adenyrr.me/
+  Training: https://train.adenyrr.me/
+  GitLab: https://gitlab.com/adenyrr
+signature: Built with intention. Operated with discipline.
+principles:
+  open_source: first
+  privacy: by_design
+  sovereignty: priority
+  automation: reproducible
+  security: defense_in_depth
+  documentation: mandatory

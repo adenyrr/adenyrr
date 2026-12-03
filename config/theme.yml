@@ -1,0 +1,21 @@
+# VOID / Living Infrastructure — local, self-contained palettes.
+dark:
+  bg: '#080B16'
+  deep: '#111728'
+  end: '#081B20'
+  nebula: '#42628E'
+  teal: '#1C756E'
+  signal: '#9CE8D1'
+  muted: '#A6BBC8'
+  text: '#E7F2F0'
+  line: '#7198BC'
+light:
+  bg: '#F6F8F9'
+  deep: '#E6EEF2'
+  end: '#E0F1EA'
+  nebula: '#6A89A9'
+  teal: '#479488'
+  signal: '#146A59'
+  muted: '#405A6B'
+  text: '#142C38'
+  line: '#527F99'

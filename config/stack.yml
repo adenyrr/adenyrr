@@ -1,0 +1,13 @@
+# Technologies used or being evaluated; not an inventory of live services.
+- layer: OBSERVABILITY
+  tools: [VictoriaMetrics, Wazuh, Falco, Trivy]
+- layer: AUTOMATION
+  tools: [GitLab, OpenTofu, Ansible, Komodo]
+- layer: TRUST
+  tools: [Authentik, OpenBao, step-ca]
+- layer: NETWORK
+  tools: [OPNsense, NetBird, BunkerWeb, Technitium]
+- layer: PLATFORM
+  tools: [Docker, Kubernetes, Traefik]
+- layer: FOUNDATION
+  tools: [Proxmox, Ceph, Debian, openSUSE]
