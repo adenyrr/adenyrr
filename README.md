@@ -22,7 +22,7 @@ I design, build and operate secure, open and reproducible infrastructure. From b
 
 ### Ecosystem / explore
 
-**[Alyx](https://github.com/adenyrr/alyx)** — Multi-agent orchestration for Open WebUI, powered by LangGraph, LiteLLM and MCP. · *public source*
+**[Alyx](https://github.com/adenyrr/alyx)** — Multi-agent orchestration for Open WebUI, powered by LangGraph, LiteLLM and MCP. · *public source* · last public push 2026-06-02
 **Calamares** — An immersive learning platform for open infrastructure, security and certification practice. · *in development*
 **[mkvoid](https://adenyrr.me/infra)** — A self-hosted infrastructure lab for reproducible operations and security engineering. · *homelab*
 **[Certification training](https://train.adenyrr.me/)** — Practice quizzes and timed mock exams for infrastructure and cloud certifications. · *published*

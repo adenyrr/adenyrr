@@ -306,7 +306,7 @@
 <path d="M 715 1358 C 760 1316 805 1393 855 1346 S 940 1370 1000 1323" fill="none" stroke="#146A59" stroke-width="1.7" opacity=".8" class="flow slow" style="animation-delay:-8.8s"/>
 <text x="57" y="1268" fill="#146A59" font-size="14" letter-spacing="3">04 / PULSE</text>
 <text x="57" y="1313" fill="#142C38" font-size="36" font-weight="600" letter-spacing="-1.6">Always evolving.</text>
-<text x="57" y="1350" fill="#405A6B" font-size="17" >Public activity appears after the first successful sync.</text>
+<text x="57" y="1350" fill="#405A6B" font-size="17" >Last observed public push: 2026-06-02 · alyx</text>
 <text x="57" y="1377" fill="#405A6B" font-size="13" letter-spacing="1">Ambient flow / not live telemetry</text>
 <text x="57" y="1438" fill="#146A59" font-size="14" letter-spacing="3">05 / CONSTELLATION</text>
 <text x="57" y="1483" fill="#142C38" font-size="36" font-weight="600" letter-spacing="-1.6">Knowledge, verified.</text>
